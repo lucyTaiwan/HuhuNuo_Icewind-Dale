@@ -9,3 +9,6 @@ https://docs.google.com/spreadsheets/d/1wvxyMGXAvplq6ompoHmTgg_TCr5BWb1ohWWIr0ES
 待補：  
 更詳細的契約表  
 把動物的數值填到角卡上
+
+FVTT模組使用筆記：  
+　點擊【M】會騎乘，點擊【N】會解除騎乘
