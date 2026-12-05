@@ -11,4 +11,5 @@ https://docs.google.com/spreadsheets/d/1wvxyMGXAvplq6ompoHmTgg_TCr5BWb1ohWWIr0ES
 把動物的數值填到角卡上
 
 FVTT模組使用筆記：  
-　點擊【M】會騎乘，點擊【N】會解除騎乘
+　點擊【M】會騎乘，點擊【N】會解除騎乘  
+　點擊快捷欄裡登記的【光圈效果(1)】會開/關紫色光暈，【變身效果(2)】則是開啟和解除變身。
